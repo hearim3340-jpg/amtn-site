@@ -71,7 +71,28 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-1px;margin:0 
 .heroart .duo{position:absolute;left:-80px;bottom:-30px;width:160px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.12))}
 @media(max-width:820px){.heroart .duo{left:-10px;width:130px;bottom:-26px}}
 .card .art{height:110px;display:flex;align-items:flex-end;margin-bottom:6px}.card .art img{height:110px;width:auto}
-.idrow{display:flex;gap:28px;align-items:center}.bun{width:190px;flex:none;transform:rotate(6deg)}@media(max-width:820px){.idrow{flex-direction:column;align-items:flex-start}.bun{width:120px;align-self:flex-end;margin-top:-6px}}
+.tbun{display:block;width:120px;margin:0 0 6px -6px;transform:rotate(-6deg)}
+.story{display:grid;grid-template-columns:repeat(4,1fr);border-radius:24px;overflow:hidden;border:1.5px solid #ececef}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
+.sc{padding:22px;border-right:1.5px solid #ececef;background:#fff}.sc:last-child{border-right:0}
+@media(max-width:820px){.sc{border-right:0;border-bottom:1.5px solid #ececef}.sc:last-child{border-bottom:0}}
+.sc .d{font-size:12px;font-weight:800;color:#2F7CF6;margin-bottom:8px}
+.sc h3{margin:0 0 6px;font-size:16.5px;letter-spacing:-.3px}.sc p{margin:0;color:#6e6e73;font-size:14px}
+.sc .chip{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;background:#f4f4f6;border-radius:999px;padding:4px 10px}
+.note{font-size:12.5px;color:#8e8e93;margin-top:10px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.vs{grid-template-columns:1fr}}
+.vs .b{border-radius:22px;padding:24px}.vs .alone{background:#f5f5f7}.vs .tog{background:#111;color:#fff}
+.vs h3{margin:0 0 12px;font-size:18px}.vs ul{margin:0;padding:0;list-style:none}.vs li{padding:8px 0;border-top:1px solid rgba(128,128,128,.2);font-size:14.5px}
+.vs .alone li{color:#555}.vs .tog li{color:#e5e5ea}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.feat{grid-template-columns:1fr 1fr}}@media(max-width:480px){.feat{grid-template-columns:1fr}}
+.ft{border:1.5px solid #ececef;border-radius:20px;padding:20px}.ft .i{font-size:22px;margin-bottom:8px}
+.ft h3{margin:0 0 4px;font-size:16px}.ft p{margin:0;color:#6e6e73;font-size:14px}
+.faq details{border-top:1px solid #ececef;padding:16px 0}.faq details:last-of-type{border-bottom:1px solid #ececef}
+.faq summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:#8e8e93;font-weight:400;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"−"}.faq details p{margin:10px 0 0;color:#555;font-size:15px}
 .visart{display:block;width:150px;margin:0 auto -22px;position:relative;z-index:1}
 .biz .art{width:130px;flex:none}
 .fbun{display:block;width:110px;margin:-78px 0 14px auto}
@@ -114,6 +135,24 @@ footer nav{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}footer nav a{
   </div>
 </div></section>
 
+<section><div class="w">
+  <div class="kick">왜 암튼이에요</div>
+  <h2>혼자 할 때와, 같이 할 때</h2>
+  <p class="sub">같은 바람도 몇 명이 원하느냐에 따라 할 수 있는 게 달라져요.</p>
+  <div class="vs">
+    <div class="b alone"><h3>😶 혼자일 때</h3><ul>
+      <li>대관은 비싸서 엄두가 안 나요</li>
+      <li>기업에 의견을 보내도 한 명의 목소리예요</li>
+      <li>같이 할 사람을 따로 구해야 해요</li>
+      <li>"이런 거 있으면 좋겠다"에서 끝나요</li></ul></div>
+    <div class="b tog"><h3>🙌 암튼으로 모이면</h3><ul>
+      <li>여럿이 나누면 대관도 부담이 확 줄어요</li>
+      <li>"152명이 원해요"는 기업도 그냥 넘기기 어려워요</li>
+      <li>같은 걸 원하는 사람이 이미 모여 있어요</li>
+      <li>목표가 차는 순간, 실제로 진행돼요</li></ul></div>
+  </div>
+</div></section>
+
 <section id="how"><div class="w">
   <div class="kick">어떻게 쓰나요</div>
   <h2>네 단계면 충분해요</h2>
@@ -131,12 +170,51 @@ footer nav{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}footer nav a{
 </div></section>
 
 <section><div class="w">
+  <div class="kick">예를 들면</div>
+  <h2>종영한 영화를 다시 극장에서</h2>
+  <p class="sub">"그 영화, 아이맥스로 한 번만 더 보고 싶다"는 생각이 실제가 되는 과정이에요.</p>
+  <div class="story">
+    <div class="sc"><div class="d">시작</div><h3>수요를 올려요</h3><p>"크리스마스에 아이맥스로 다시 보기 · 서울 · 40명"을 올려요.</p><span class="chip">업체가 필요해요</span></div>
+    <div class="sc"><div class="d">모집 중</div><h3>사람이 모여요</h3><p>같은 영화를 그리워하던 사람들이 "나도 원해요"를 누르고 친구에게 공유해요.</p><span class="chip">32 / 40명</span></div>
+    <div class="sc"><div class="d">목표 달성</div><h3>amtn이 연결해요</h3><p>극장에 대관을 문의하고, 날짜 · 1인 가격 · 환불 규정을 제안으로 보내 드려요.</p><span class="chip">제안 도착</span></div>
+    <div class="sc"><div class="d">상영일</div><h3>함께 봐요</h3><p>참여를 확정하고 극장에 각자 결제하면, 앱에 입장 티켓이 생겨요.</p><span class="chip">🎟️ 티켓</span></div>
+  </div>
+  <p class="note">이해를 돕기 위한 예시예요. 실제 진행은 업체 사정에 따라 달라질 수 있어요.</p>
+</div></section>
+
+<section><div class="w">
+  <img class="tbun" src="img/bunny.png" alt="amtn 캐릭터 토끼">
   <div class="kick">이런 걸 할 수 있어요</div>
   <h2>혼자는 어렵지만, 같이라면</h2>
   <p class="sub">극장 대관부터 동네 러닝까지. 원하는 사람만 모이면 시작돼요.</p>
   <div class="ideas">
     <span class="idea">🎬 종영 영화 아이맥스 재상영</span><span class="idea">🍪 단종 과자 재출시 요청</span><span class="idea">🏃 한강 러닝 30명</span><span class="idea">🏺 도자기 클래스 단체 할인</span><span class="idea">🎳 볼링장 통대관</span><span class="idea">📚 온라인 독서 모임</span><span class="idea">🛍️ 동네 플리마켓 함께 열기</span><span class="idea">🎤 콘서트 실황 단체 관람</span>
   </div>
+</div></section>
+
+<section><div class="w">
+  <div class="kick">암튼에 있는 것들</div>
+  <h2>모이고, 정하고, 만나기까지</h2>
+  <p class="sub">필요한 건 앱 안에 다 있어요.</p>
+  <div class="feat">
+    <div class="ft"><div class="i">📍</div><h3>지역으로 찾기</h3><p>서울 · 부산 · 온라인처럼 지역이 붙어 있어서 가까운 수요를 쉽게 찾아요.</p></div>
+    <div class="ft"><div class="i">💬</div><h3>모임 채팅방</h3><p>목표가 차면 자동으로 열려요. 모임장 · 공지 · 정할 것 체크까지 있어요.</p></div>
+    <div class="ft"><div class="i">🔔</div><h3>알림</h3><p>목표 달성, 제안 도착, 기업 답변처럼 중요한 순간마다 바로 알려 줘요.</p></div>
+    <div class="ft"><div class="i">🎟️</div><h3>입장 티켓</h3><p>확정하고 결제하면 앱에 QR 티켓이 생겨서, 현장에서 보여 주면 돼요.</p></div>
+    <div class="ft"><div class="i">🧾</div><h3>결제는 업체에 직접</h3><p>amtn은 돈을 대신 받지 않아요. 참여자가 업체에 각자 결제해요.</p></div>
+    <div class="ft"><div class="i">🛡️</div><h3>신고 · 차단</h3><p>불편한 글이나 사람은 바로 신고 · 차단할 수 있고, 운영팀이 24시간 안에 확인해요.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w faq">
+  <div class="kick">자주 묻는 질문</div>
+  <h2>궁금한 게 있나요?</h2>
+  <details><summary>암튼은 무료인가요?</summary><p>네, 수요를 올리고 참여하는 건 모두 무료예요. 업체를 이용하는 비용만 업체에 직접 내요.</p></details>
+  <details><summary>목표 인원이 안 차면 어떻게 돼요?</summary><p>아무 일도 일어나지 않아요. 돈이 나가지 않고, 기간이 끝나면 수요가 마감돼요. 다시 올릴 수도 있어요.</p></details>
+  <details><summary>업체가 거절하면요?</summary><p>운영팀이 다른 곳에 다시 알아봐요. 그래도 연결이 안 되면 참여자 모두에게 솔직하게 알려 드려요. 비용은 나가지 않아요.</p></details>
+  <details><summary>기업에 요청하면 꼭 답이 오나요?</summary><p>amtn은 모인 목소리를 기업에 전달하는 것까지 약속해요. 답할지는 기업이 정하지만, 답이 오면 수요 화면에 그대로 공개하고 알려 드려요.</p></details>
+  <details><summary>Android도 나오나요?</summary><p>iPhone을 먼저 출시하고, Android도 이어서 준비하고 있어요.</p></details>
+  <p class="note">더 궁금한 건 <a href="support.html">고객센터</a>에서 볼 수 있어요.</p>
 </div></section>
 
 <section><div class="w">
@@ -155,7 +233,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}footer nav a{
 </div></section>
 
 <footer><div class="w">
-  <img class="fbun" src="img/bunny.png" alt="amtn 캐릭터 토끼">
   <nav><a href="support.html">고객센터</a><a href="terms.html">이용약관</a><a href="privacy.html"><b>개인정보처리방침</b></a><a href="policy.html">운영정책</a><a href="delete.html">계정 삭제</a></nav>
   amtn 운영자 · 문의 <a href="mailto:amtn.help@gmail.com">amtn.help@gmail.com</a>
 </div></footer>
